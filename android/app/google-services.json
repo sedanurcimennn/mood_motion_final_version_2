@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1004827981300",
+    "project_id": "mood-motion-final-version",
+    "storage_bucket": "mood-motion-final-version.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1004827981300:android:5d79dc8c95afcd50b935a1",
+        "android_client_info": {
+          "package_name": "com.example.mood_motion_final_version"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCd9R-RqjnG0Yo2g0y_PIZ6CbPx5udZDgU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
